@@ -1,0 +1,44 @@
+# ==========================================
+# Compilers, Assemblers, & Linkers Output
+# ==========================================
+# Object files
+*.o
+*.obj
+
+# Executables
+*.exe
+*.out
+*.bin
+*.elf
+*.com
+
+# Listing and Map files (generated during assembly/linking)
+*.lst
+*.map
+*.txt
+
+# Libraries
+*.lib
+*.a
+*.so
+*.dll
+
+# ==========================================
+# Tool-Specific Outputs
+# ==========================================
+# SASM (SimpleASM) IDE files
+*.sasm
+
+# NASM/MASM/TASM temporary debug files
+*.tds
+*.pdb
+*.ilk
+
+# ==========================================
+# OS & IDE Trash
+# ==========================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
